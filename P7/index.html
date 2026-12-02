@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>P7 - Multimedia del departamento</title>
+    </head>
+    <body>
+        <header>
+            <h1>Multimedia del departamento de informática</h1>
+            <p>Ejemplos de imágenes, audio y vídeo en una página HTML.</p>
+        </header>
+        <main>
+            <section>
+                <h2>Una red local</h2>
+                <figure>
+                    <img src="imagenes/red.svg" alt="Tres ordenadores conectados por cable a un switch" width="300" height="200">
+                    <figcaption>El switch conecta los equipos de una red local.</figcaption>
+                </figure>
+            </section>
+            <section>
+                <h2>Sonido de aviso</h2>
+                <p>Este audio es un ejemplo de un aviso de ordenador.</p>
+                <audio controls preload="metadata">
+                    <source src="multimedia/aviso.wav" type="audio/wav">
+                    Tu navegador no permite reproducir este audio.
+                </audio>
+                <p>Descripción del audio: se escuchan tres pitidos cortos, separados por pausas.</p>
+                <p><a href="multimedia/aviso.wav">Descargar el sonido de aviso</a></p>
+            </section>
+            <section>
+                <h2>Comprobar la conexión de red</h2>
+                <p>Vídeo sin sonido con tres comprobaciones básicas.</p>
+                <video controls width="300" preload="metadata" poster="multimedia/portada.png">
+                    <source src="multimedia/conexion.mp4" type="video/mp4">
+                    Tu navegador no permite reproducir este vídeo.
+                </video>
+                <h3>Contenido del vídeo</h3>
+                <ol>
+                    <li>Revisar que el cable de red esté conectado.</li>
+                    <li>Comprobar la dirección IP del equipo.</li>
+                    <li>Comprobar la comunicación con la puerta de enlace.</li>
+                </ol>
+                <p><a href="multimedia/conexion.mp4">Descargar el vídeo sobre la conexión de red</a></p>
+            </section>
+        </main>
+        <footer>
+            <p>Ricardo Fresno - Práctica 7</p>
+        </footer>
+    </body>
+</html>

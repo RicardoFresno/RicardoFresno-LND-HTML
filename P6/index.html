@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>P6 - Formulario de soporte técnico</title>
+    </head>
+    <body>
+        <h1>Formulario de soporte técnico</h1>
+        <p>Completa los datos para describir una incidencia informática.</p>
+        <p>Es un formulario de práctica: usa datos inventados. No envía ni guarda incidencias.</p>
+
+        <!-- Los campos obligatorios llevan el atributo required -->
+        <form action="resultado.html" method="get">
+            <fieldset>
+                <legend>Datos de contacto</legend>
+                <p>
+                    <label for="nombre">Nombre (obligatorio):</label>
+                    <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+                </p>
+                <p>
+                    <label for="correo">Correo electrónico (obligatorio):</label>
+                    <input type="email" id="correo" name="correo" autocomplete="email" required>
+                </p>
+                <p>
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" autocomplete="tel">
+                </p>
+            </fieldset>
+            <fieldset>
+                <legend>Datos de la incidencia</legend>
+                <p>
+                    <label for="equipo">Nombre del equipo (obligatorio):</label>
+                    <input type="text" id="equipo" name="equipo" placeholder="PC-01" required>
+                </p>
+                <p>
+                    <label for="tipo">Tipo de problema (obligatorio):</label>
+                    <select id="tipo" name="tipo" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="hardware">Hardware</option>
+                        <option value="software">Software</option>
+                        <option value="red">Red o Internet</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="fecha">Fecha del problema:</label>
+                    <input type="date" id="fecha" name="fecha">
+                </p>
+                <p>
+                    <label for="descripcion">Descripción del problema (obligatorio):</label><br>
+                    <textarea id="descripcion" name="descripcion" rows="6" cols="30" required></textarea>
+                </p>
+            </fieldset>
+            <fieldset>
+                <legend>Prioridad</legend>
+                <input type="radio" id="normal" name="prioridad" value="normal" checked>
+                <label for="normal">Normal</label>
+                <input type="radio" id="alta" name="prioridad" value="alta">
+                <label for="alta">Alta</label>
+            </fieldset>
+            <p>
+                <button type="submit">Probar formulario</button>
+                <button type="reset">Borrar datos</button>
+            </p>
+        </form>
+    </body>
+</html>
